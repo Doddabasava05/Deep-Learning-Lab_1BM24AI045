@@ -1,0 +1,3 @@
+probe,recurrent_gain,sequence_length,final_hidden_abs_mean,loss,gradient_norm_before_clipping,gradient_norm_after_clipping
+vanishing: recurrent gain 0.5,0.5,60,8.673617379884035e-19,7.52316384526264e-37,1.8055593228630336e-34,1.8055593228630336e-34
+exploding: recurrent gain 1.2,1.2,60,56347.51435316667,3175042373.780324,317504237378.0324,1.0

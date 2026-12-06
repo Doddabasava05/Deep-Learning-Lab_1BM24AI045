@@ -1,0 +1,24 @@
+
+# Python environments
+.venv/
+.venv-gpu/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+
+# Datasets and audio recordings
+**/data/
+**/recordings/
+*.wav
+*.mp3
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.npz
+
+# Old nested repository
+Deep-Learning-Lab_1BM24AI045/

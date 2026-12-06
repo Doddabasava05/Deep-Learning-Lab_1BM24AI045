@@ -1,0 +1,12 @@
+group,experiment,model_type,optimizer,schedule,dropout,weight_decay,augmentation,early_stopping,stopped_early,epochs_run,best_epoch,best_train_loss,best_train_accuracy,best_validation_loss,best_validation_accuracy,train_validation_accuracy_gap,test_loss,test_accuracy,model_file
+optimizer_lr,SGD_Momentum_Constant,plain,sgd_momentum,constant,0.0,0.0,False,False,False,6,5,0.359490936756134,85.8625,0.42951765727996827,84.5,1.3624999999999972,0.47195441198349,83.0,sgd_momentum_constant.pth
+optimizer_lr,SGD_Momentum_Cosine,plain,sgd_momentum,cosine,0.0,0.0,False,False,False,6,6,0.29397306418418884,88.95,0.39153734016418457,86.15,2.799999999999997,0.4213995606899261,84.85,sgd_momentum_cosine.pth
+optimizer_lr,Adam_Constant,plain,adam,constant,0.0,0.0,False,False,False,6,6,0.3274901440143585,87.7625,0.39811652326583863,86.05,1.7125000000000057,0.4171074199676514,84.9,adam_constant.pth
+optimizer_lr,Adam_Cosine,plain,adam,cosine,0.0,0.0,False,False,False,6,6,0.314610737323761,88.375,0.3984339146614075,85.55,2.825000000000003,0.4136940293312073,85.35,adam_cosine.pth
+regularization,Baseline_No_Regularization,plain,adam,constant,0.0,0.0,False,False,False,10,6,0.3274901440143585,87.7625,0.39811652326583863,86.05,1.7125000000000057,0.4171074199676514,84.9,baseline_no_regularization.pth
+regularization,Dropout_0.5,plain,adam,constant,0.5,0.0,False,False,False,10,9,0.4552079348564148,83.7,0.40617517042160034,85.9,-2.200000000000003,0.4315549039840698,85.05,dropout_0.5.pth
+regularization,L2_WeightDecay_1e-4,plain,adam,constant,0.0,0.0001,False,False,False,10,6,0.3329697337150574,87.5875,0.40142570686340334,86.0,1.5875000000000057,0.4205563554763794,84.7,l2_weightdecay_1e-4.pth
+regularization,Data_Augmentation,plain,adam,constant,0.0,0.0,True,False,False,10,9,0.6129216136932373,76.0625,0.5494279351234436,79.0,-2.9375,0.5487872023582459,78.65,data_augmentation.pth
+regularization,Early_Stopping,plain,adam,constant,0.0,0.0,False,True,True,9,6,0.3274901440143585,87.7625,0.39811652326583863,86.05,1.7125000000000057,0.4171074199676514,84.9,early_stopping.pth
+architecture,Plain_MLP,plain,adam,constant,0.0,0.0,False,False,False,10,6,0.3274901440143585,87.7625,0.39811652326583863,86.05,1.7125000000000057,0.4171074199676514,84.9,plain_mlp.pth
+architecture,Residual_MLP,residual,adam,constant,0.0,0.0,False,False,False,10,6,0.3173829777240753,87.8125,0.39707057785987854,86.05,1.7625000000000028,0.41246680212020875,85.55,residual_mlp.pth

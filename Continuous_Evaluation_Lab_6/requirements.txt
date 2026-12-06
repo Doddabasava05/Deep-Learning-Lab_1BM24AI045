@@ -1,0 +1,6 @@
+# PyTorch is intentionally not pinned here. Keep the CUDA-enabled PyTorch
+# installation already configured for the lab environment.
+numpy
+matplotlib
+scikit-learn
+datasets
