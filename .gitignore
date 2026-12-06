@@ -1,8 +1,8 @@
-
 # Python environments
 .venv/
 .venv-gpu/
 venv/
+env/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
@@ -13,12 +13,16 @@ __pycache__/
 **/recordings/
 *.wav
 *.mp3
+*.npz
 
 # Model checkpoints
 *.pth
 *.pt
 *.ckpt
-*.npz
+
+# Operating system files
+.DS_Store
+Thumbs.db
 
 # Old nested repository
-Deep-Learning-Lab_1BM24AI045/
+/Deep-Learning-Lab_1BM24AI045/
